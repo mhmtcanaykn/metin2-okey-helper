@@ -44,7 +44,7 @@ Yöntem ve tüm ölçümler: [`docs/RAPOR.md`](docs/RAPOR.md) · Geliştirme sü
 ```bash
 git clone https://github.com/mhmtcanaykn/metin2-okey-helper.git
 cd metin2-okey-helper
-pip install mss opencv-python numpy keyboard numba customtkinter pillow
+pip install -r requirements.txt
 ```
 
 Python kurmadan kullanmak için tek dosyalık `.exe` üretilebilir (aşağıda **Paketleme**). Arkadaşına verilecek kurulum rehberi: [`KURULUM.md`](KURULUM.md).

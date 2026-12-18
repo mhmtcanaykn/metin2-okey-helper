@@ -87,7 +87,7 @@ Geliştirme yapay zekâ kodlama ajanlarıyla (Antigravity ve Claude Code) yürü
 ## 3. Geliştirme ortamı
 
 ```bash
-pip install mss opencv-python numpy keyboard numba customtkinter pillow
+pip install -r requirements.txt
 python -m unittest discover -s tests     # 129 test, ~70 sn
 python helper.py --demo                  # oyunsuz uçtan uca deneme
 ```

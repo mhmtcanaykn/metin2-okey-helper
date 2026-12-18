@@ -1,0 +1,7 @@
+mss
+opencv-python
+numpy
+keyboard
+numba
+customtkinter
+pillow
