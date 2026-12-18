@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Paketleme çıktıları (python paketle.py): .exe ve yanındaki OkeyVerileri\
+build/
+dist/
+*.spec
+
+# Kullanıcıya özel, program çalışırken oluşan dosyalar
+ayarlar.json
+oyun_kaydi*.csv
+oyun_kayitlari/
+oyun_kayitlari_demo/
+supheli/
+yedek/
+vision_debug.png
+
+# Arşivler ve yedekler
+*.zip
+*.rar
+*.7z
+
+# Araştırma çıktıları (betiklerle yeniden üretilebilir)
+*.log
+arastirma/runs/
+
+# Editör ve araç ayarları
+.claude/
+.vscode/
+.idea/
