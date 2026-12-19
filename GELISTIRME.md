@@ -135,4 +135,3 @@ Mevcut yöntemin tavanı yaklaşık %11,5; kusursuz oyun için kaba tahmin %12�
 - GitHub Actions'ta Windows üzerinde testlerin otomatik çalışması.
 - `helper.py` ve `solver.py` büyük dosyalar; durum takibi, kayıt ve okuma mantığı daha küçük modüllere ayrılabilir.
 - Adlandırma Türkçe ve İngilizce karışık; yeni kodda tek bir dil seçilmesi okunurluğu artırır.
-- Bir lisans belirlenmesi (README'de "henüz yok").

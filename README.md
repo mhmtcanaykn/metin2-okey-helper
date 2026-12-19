@@ -145,4 +145,6 @@ Kod hiçbir koşulda oyuna tıklama veya tuş girdisi gönderen bir işlev içer
 
 ## Lisans
 
-Bu proje için henüz bir lisans belirlenmemiştir; açıkça izin verilmedikçe tüm hakları saklıdır.
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+
+Kod MIT lisansı kapsamındadır. Metin2 adı ile `templates/` ve `tests/` altındaki oyundan alınmış görseller Gameforge'a aittir ve bu lisansa dahil değildir.
