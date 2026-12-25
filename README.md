@@ -1,4 +1,10 @@
-# Okey Yardımcısı
+# Okey Yardımcısı (Okey Helper)
+
+> **In English:** A decision support tool for the Okey card event in Metin2, written in Python for Windows. It reads the cards from the screen, simulates 6,400 possible futures for every move with Monte Carlo and solves the last 7 cards exactly, in about 0.09 seconds on average. In 20,000 simulated games it reached the top reward (400+ points) in 11.5% of them, up from 2.9% with the first version.
+>
+> It only reads the screen and shows suggestions. It never clicks or sends keys to the game.
+>
+> **Built with:** Python, numba, computer vision, CustomTkinter · 129 unit tests, run on GitHub Actions
 
 Metin2 **Okey Kart Oyunu** etkinliği için Windows'ta çalışan bir karar destek aracı. Oyun penceresini ekran görüntüsüyle okur, Monte Carlo simülasyonuyla her olası hamleyi değerlendirir ve oyuncuya hangi üç kartı oynayacağını ya da hangi kartı atacağını önerir. Amaç, sandık eşiklerine (300 gümüş, 400 altın) ulaşma olasılığını en yükseğe çıkarmaktır.
 
